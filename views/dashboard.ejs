@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Dashboard</title>
+  <link rel="stylesheet" href="/css/styles.css" />
+</head>
+<body>
+  <div class="container">
+    <div class="card">
+      <h1>Welcome, <%= name %>!</h1>
+      <p>This is your dashboard. You can extend it with student data, announcements, or course details.</p>
+      <form action="/logout" method="post">
+        <button type="submit" class="secondary">Logout</button>
+      </form>
+    </div>
+  </div>
+</body>
+</html>
